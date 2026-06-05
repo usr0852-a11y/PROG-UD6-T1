@@ -10,5 +10,32 @@ public class Pelicula {
     this.genero = genero;
     this.duracionMinutos = duracionMinutos;
   }
-  
+
+  // Getters
+
+  public String getTitulo() {
+    return titulo;
+  }
+
+  public String getGenero() {
+    return genero;
+  }
+
+  public int getDuracionMinutos() {
+    return duracionMinutos;
+  }
+
+  // Setters
+
+  public void setTitulo(String titulo) {
+    this.titulo = titulo;
+  }
+
+  public void setGenero(String genero) {
+    this.genero = genero;
+  }
+
+  public void setDuracionMinutos(int duracionMinutos) {
+    this.duracionMinutos = duracionMinutos;
+  }
 }
