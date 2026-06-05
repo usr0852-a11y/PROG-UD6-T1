@@ -47,4 +47,22 @@ public class Pedido {
     public void setParaLlevar(boolean paraLlevar) {
         this.paraLlevar = paraLlevar;
     }
+
+    @Override
+    public String toString() {
+        return codigo + " -- " + cliente + " -- " + producto + " -- para llevar:" + paraLlevar;
+    }
+
+    @Override
+    public boolean equals(Object object) {
+    // Convertir object a Pedido 
+    Pedido otroPedido = (Pedido) object; // otro es un pedido 
+    
+    if (codigo == (otroPedido.codigo)) { // Comparamos los códigos
+        return true;
+    } else {
+        return false;
+    }
+
+    }
 }
