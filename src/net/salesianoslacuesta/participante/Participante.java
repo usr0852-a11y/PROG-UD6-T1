@@ -33,4 +33,26 @@ public class Participante {
     public void setCategoria(String categoria) {
         this.categoria = categoria
     }
+
+    @Override
+    public String toString() {
+        return idJugador + " -- " + nombre + " -- " + categoria;
+    }
+
+    @Override
+    public boolean equals(Object object) {
+        //Convertir object a Participante
+        Participante otroParticipante =  (Participante) object; // otro es un participante
+
+        if (idJugador == (otroParticipante.idJugador)) { // Comparamos los idJugador de los participantes
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    @Override
+    public int hashCode() { // El hascode coge el valor del id Jugador yqs por ejemplo J002 y le aplica una fórmula y devuelve un número entero, ese número es el cajón donde el HashSet va a guardar a ese Participante. Si llega otro Participante con el mismo code al tener el mismo code no lo acepta
+        return Objects.hashCode(idJugador);
+    }
 }
