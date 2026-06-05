@@ -12,4 +12,25 @@ public class Participante {
         this.categoria = categoria;
     }
     
+    // Getters
+    public String getIdJugador() {
+        return idJugador;
+    }
+    public String getNombre() {
+        return nombre;
+    }
+    public String getCategoria() {
+        return categoria;
+    }
+
+    // Setters
+    public void setIdJugador(String idJugador) {
+        this.idJugador = idJugador;
+    }
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+    public void setCategoria(String categoria) {
+        this.categoria = categoria
+    }
 }
